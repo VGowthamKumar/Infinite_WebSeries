@@ -1,0 +1,242 @@
+    body {
+        background-color: rgb(23, 23, 23);
+        font-family: fantasy;
+    }
+
+    #card { 
+        /* border: 2px solid red; */
+        width: 100%;
+        display: flex;
+        /* padding: 10px; */
+        flex-wrap: wrap;
+        /* justify-content: space-between; */
+        gap: 80px;
+        margin-top: 115px;
+        /* margin-left: 40px; */
+        /* justify-content: center; */
+
+    }
+
+    .cards {
+        /* border: 2px solid gray; */
+        width: 400px;
+        height: 370px;
+        border-radius: 15px;
+        margin-left: 30px;
+        transition: 0.5s ease-out;
+        background-color: rgb(130, 130, 130);
+        /* box-shadow: 20px 20px 20px red; */
+
+    }
+
+    .cards:hover {
+        transform: scale(1.03);
+
+    }
+
+    .card-body {
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    .card-body i {
+        font-size: 30px;
+    }
+
+    .card-body p {
+        color: rgb(61, 61, 61);
+    }
+
+    .card-body button {
+        position: relative;
+        bottom: 220px;
+        left: 375px;
+        /* display: none; */
+        opacity: 0;
+        transition: 0.4s ease-in-out;
+        border-radius: 20px;
+
+    }
+
+    .cards:hover .card-body button {
+        opacity: 1;
+        position: relative;
+        bottom: 220px;
+        box-shadow: 10px 10px 10px;
+        /* left: 280px; */
+        /* display: block; */
+        transform: translateX(-78px);
+
+    }
+
+    #card img {
+        border-radius: 8px;
+        width: 100%;
+        height: 220px;
+        box-shadow: 0px 20px 20px;
+    }
+
+    .butt {
+        display: flex;
+        flex-direction: column;
+        width: 90px;
+        gap: 8px;
+        /* border: 2px soild red; */
+    }
+
+    .card-body button:hover {
+        cursor: pointer;
+    }
+
+    #butt1 {
+        padding: 5px;
+        font-family: fantasy;
+    }
+
+    #butt1 i {
+        font-size: 15px;
+    }
+
+    #butt2 {
+        width: 35px;
+        margin-left: 30px;
+        transition-delay: 0.2s;
+        padding: 5px;
+        border-radius: 50%;
+    }
+
+    .navbar {
+        border: 2px solid rgb(97, 97, 97);
+        width: 95%;
+        margin-left: 30px;
+        height: 100px;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 20px;
+        background-color: black;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        box-shadow: 0px 10px 100px rgb(5, 5, 75);
+    }
+
+    .nav1 img {
+        border-radius: 20px;
+        width: auto;
+        height: 100px;
+        /* margin-left: px; */
+    }
+
+    .nav2 {
+        display: flex;
+        width: 500px;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav2 input {
+        height: 30px;
+        padding: 10px 20px;
+        width: 250px;
+        border-radius: 20px;
+        background-color: rgb(40, 40, 40);
+        border: none;
+        color: black;
+
+    }
+
+    .nav2 button {
+        padding: 10px 30px;
+        border-radius: 40px;
+        border: none;
+        background-color: rgb(5, 5, 75);
+        color: Gold;
+        font-family: fantasy;
+        /* transition: 2s ease-out; */
+    }
+
+    .nav2 button:hover {
+        background-color: Gold;
+        color: rgb(5, 5, 75);
+        cursor: pointer;
+    }
+
+    .nav2 svg:hover {
+        cursor: pointer;
+    }
+
+    #filter_bar {
+        display: none;
+        padding: 15px;
+        height: 100px;
+        width: 92%;
+        margin-left: 32px;
+        margin-top: 115px;
+        background-color: white;
+        border-radius: 10px;
+        justify-content: space-between;
+    }
+    #filter_CB {
+        width: 500px;
+    }
+
+    #filter_CB h4 {
+        margin: 10px 0;
+    }
+
+    #filter_CB input {
+        margin: 0 5px;
+    }
+
+    .filter_CB_inputs {
+        margin: 10px;
+        padding: 5px 8px;
+        border-radius: 10px;
+        border: 1px solid gray;
+        background-color: rgb(188, 187, 187);
+
+    }
+
+    .filter_CB_inputs,
+    .filter_CB_inputs input,
+    .filter_CB_inputs label:hover {
+        cursor: pointer;
+    }
+
+    #range {
+        width: 400px;
+    }
+    #range input{
+        cursor: pointer;
+    }
+    #filter_range {
+        margin-left: 30px;
+        font-family: fantasy;
+    }
+
+    #filter_radio {
+        width: 550px;
+    }
+    #filter_radio label:hover{
+        cursor: pointer;
+    }
+    #language {
+        /* margin: 10px; */
+        padding: 5px 6px;
+        border-radius: 10px;
+        border: 1px solid gray;
+        background-color: rgb(188, 187, 187);
+    }
+    #apply_filter{
+        margin-top: 30px;
+        width: 150px;
+    }
+        #filter_bar button{
+        height: 40px;
+        width: 110px;
+        border-radius: 10px;
+        border: 1px solid gray;
+        background-color: rgb(188, 187, 187);
+    }

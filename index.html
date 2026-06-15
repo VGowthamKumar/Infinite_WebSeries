@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title> 
+    <link rel="stylesheet" href="./search.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="nav1">
+            <img src="./assests/logo.png"
+                alt="">
+        </div>
+        <div class="nav2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="white" id="filter" onclick="filterbar()"
+                viewBox="0 0 16 16">
+                <path 
+                    d="M1.5 1.5A.5.5 0 0 1 2 1h12a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.128.334L10 8.692V13.5a.5.5 0 0 1-.342.474l-3 1A.5.5 0 0 1 6 14.5V8.692L1.628 3.834A.5.5 0 0 1 1.5 3.5zm1 .5v1.308l4.372 4.858A.5.5 0 0 1 7 8.5v5.306l2-.666V8.5a.5.5 0 0 1 .128-.334L13.5 3.308V2z" />
+            </svg> 
+            <!-- <select name="" id="ser" >
+                <option value="title" id="search_by_title">Search by title</option>
+                <option value="episodes" id="search_by_episodes">Search by episodes</option>
+                <option value="studio" id="search_by_studio">Search by studio</option>
+                <option value="language" id="search_by_language">Search by language</option>
+            </select> -->
+            <input type="text" placeholder="Search" id="search">
+            <button onclick="searchedcard()" >Search</button>
+        </div>
+    </div>
+    <div id="filter_bar" style="font-family: Georgia, 'Times New Roman', Times, serif;">
+        <div id="filter_CB">
+            <h4>Select by: </h4>
+            <div>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Action" value="Action"><label for="Action">Action</label></span>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Drama" value="Drama"><label for="Drama">Drama</label></span>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Advanture" value="Advanture"><label for="Advanture">Advanture</label></span><br><br>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Crime" value="Crime"><label for="Crime">Crime</label></span>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Fantasy" value="Fantasy"><label for="Fantasy">Fantasy</label></span>
+                <span class="filter_CB_inputs"><input type="checkbox" id="Thriller" value="Thriller"><label for="Thriller">Thriller</label></span>
+            </div>
+        </div>
+        <div id="range">
+            <h4>Episodes more than :</h4>
+            <span id="filter_range_update" style="font-family: fantasy;"></span>
+            <input type="range" min="0" max="500" value="0" id="filter_range">
+        </div>
+        <div id="filter_radio">
+            <h4>Language:</h4>
+            <span id="language"><input type="radio" id="Hindi" name="language"><label for="Hindi">Hindi</label></span>
+            <span id="language"><input type="radio" id="English" name="language"><label for="English">English</label></span>
+            <span id="language"><input type="radio" id="Japanese" name="language"><label for="Japanese">Japanese</label></span>
+            <span id="language"><input type="radio" id="Korean" name="language"><label for="Korean">Korean</label></span>
+        </div>
+        <div id="apply_filter">
+            <button onclick="filter()"> apply Filter</button>
+        </div>
+    </div>
+    <div id="card"></div>
+    <script src="./search.js"></script>
+</body>
+
+</html>
